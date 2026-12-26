@@ -11,5 +11,5 @@
 #   - board: nice_nano_v2
 #     shield: reviung41
 #
-board: [ "nice_nano", "nice_nano_v2" ]
+board: [ "nice_nano@1.0.0//zmk" ]
 shield: [ "murphpad", "settings_reset" ]
